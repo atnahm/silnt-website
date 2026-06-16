@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="relative z-20 w-full border-t border-white/[0.06] py-[80px]">
+    <footer className="relative z-20 w-full border-t border-white/[0.06] py-12 md:py-[80px]">
       {/* Metallic translucent footer background */}
       <div className="absolute inset-0 bg-gradient-to-t from-zinc-500/[0.06] via-zinc-400/[0.04] to-transparent backdrop-blur-xl" />
       {/* Top sheen */}

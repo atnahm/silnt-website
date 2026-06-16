@@ -193,17 +193,17 @@ export default function HeroGlobe() {
         ref={containerRef} 
         className="fixed inset-0 w-full h-full z-0 pointer-events-none opacity-50" 
       />
-      <section className="relative min-h-screen flex flex-col items-center justify-center w-full px-margin-mobile md:px-margin-desktop pt-32 pb-24 overflow-hidden z-10">
-        <div className="max-w-4xl mx-auto text-center flex flex-col items-center gap-8">
-          <p className="font-label-sm text-[11px] uppercase tracking-[0.3em] text-white/30">Sovereign Infrastructure</p>
-          <h1 className="font-display-lg text-[36px] md:text-[56px] leading-[1.08] tracking-tight text-white max-w-4xl">
+      <section className="relative min-h-screen flex flex-col items-center justify-center w-full px-margin-mobile md:px-margin-desktop pt-24 md:pt-32 pb-16 md:pb-24 overflow-hidden z-10">
+        <div className="max-w-4xl mx-auto text-center flex flex-col items-center gap-6 md:gap-8 mt-12 md:mt-0">
+          <p className="font-label-sm text-[10px] md:text-[11px] uppercase tracking-[0.3em] text-white/30">Sovereign Infrastructure</p>
+          <h1 className="font-display-lg text-[32px] md:text-[56px] leading-[1.1] md:leading-[1.08] tracking-tight text-white max-w-4xl px-2 md:px-0">
             Building infrastructure for the systems that run the world.
           </h1>
-          <p className="font-body-lg text-[19px] md:text-[22px] text-white/55 max-w-2xl leading-relaxed">
+          <p className="font-body-lg text-[16px] md:text-[22px] text-white/55 max-w-2xl leading-relaxed px-4 md:px-0">
             SILNT develops secure, compliant intelligence layers that bridge legacy enterprise systems without compromising safety.
           </p>
-          <div className="mt-6">
-            <a className="inline-flex items-center justify-center font-label-sm text-[12px] uppercase tracking-[0.15em] text-white border border-white/20 bg-white/[0.04] backdrop-blur-sm px-8 py-4 hover:bg-white/10 hover:border-white/40 transition-all duration-300" href="#architecture">
+          <div className="mt-4 md:mt-6">
+            <a className="inline-flex items-center justify-center font-label-sm text-[11px] md:text-[12px] uppercase tracking-[0.15em] text-white border border-white/20 bg-white/[0.04] backdrop-blur-sm px-6 md:px-8 py-3 md:py-4 hover:bg-white/10 hover:border-white/40 transition-all duration-300" href="#architecture">
               Explore Our Architecture
             </a>
           </div>
