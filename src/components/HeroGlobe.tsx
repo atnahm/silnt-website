@@ -203,8 +203,8 @@ export default function HeroGlobe() {
             SILNT develops secure, compliant intelligence layers that bridge legacy enterprise systems without compromising safety.
           </p>
           <div className="mt-4 md:mt-6">
-            <a className="inline-flex items-center justify-center font-label-sm text-[11px] md:text-[12px] uppercase tracking-[0.15em] text-white border border-white/20 bg-white/[0.04] backdrop-blur-sm px-6 md:px-8 py-3 md:py-4 hover:bg-white/10 hover:border-white/40 transition-all duration-300" href="#architecture">
-              Explore Our Architecture
+            <a className="inline-flex items-center justify-center font-label-sm text-[11px] md:text-[12px] uppercase tracking-[0.15em] text-white border border-white/20 bg-white/[0.04] backdrop-blur-sm px-6 md:px-8 py-3 md:py-4 hover:bg-white/10 hover:border-white/40 transition-all duration-300" href="/products">
+              Explore Our Products and Offerings
             </a>
           </div>
         </div>

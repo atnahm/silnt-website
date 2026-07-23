@@ -14,12 +14,7 @@ export default function Philosophy() {
         <p className="font-body-lg text-[16px] md:text-xl text-white/50 leading-relaxed max-w-3xl px-4 md:px-0">
           We engineer AI that operates seamlessly within highly regulated environments, ensuring absolute data sovereignty and non-harmful integration with foundational legacy systems. Our architecture is designed for institutional permanence, rejecting transient trends in favor of cryptographic verifiable security and strict operational boundaries.
         </p>
-        <div className="mt-10 md:mt-14">
-          <a className="inline-flex items-center group gap-3" href="#">
-            <span className="font-label-sm text-[11px] md:text-[12px] uppercase tracking-[0.2em] text-white/60 border-b border-white/20 pb-1 group-hover:text-white group-hover:border-white/60 transition-all duration-300">Read the Whitepaper</span>
-            <span className="material-symbols-outlined text-white/40 group-hover:text-white group-hover:translate-x-1 transition-all duration-300 text-base">arrow_forward</span>
-          </a>
-        </div>
+
       </div>
     </section>
   );
